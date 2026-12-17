@@ -1,0 +1,10 @@
+[project]
+name = "draftfuzzy"
+version = "0.1.0"
+description = "Predição de desempenho no draft da NBA por lógica fuzzy"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["ignore::scipy.stats.ConstantInputWarning"]

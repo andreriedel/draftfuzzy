@@ -1,0 +1,297 @@
+ano,escolha,time,jogador,bbref_id,universidade,pid,universitario
+2022,1,ORL,Paolo Banchero,banchpa01,Duke,75268.0,True
+2022,2,OKC,Chet Holmgren,holmgch01,Gonzaga,75750.0,True
+2022,3,HOU,Jabari Smith Jr.,smithja05,Auburn,74981.0,True
+2022,4,SAC,Keegan Murray,murrake02,Iowa,73465.0,True
+2022,5,DET,Jaden Ivey,iveyja01,Purdue,73289.0,True
+2022,6,IND,Bennedict Mathurin,mathube01,Arizona,73674.0,True
+2022,7,POR,Shaedon Sharpe,sharpsh01,Kentucky,,False
+2022,8,NOP,Dyson Daniels,daniedy01,,,False
+2022,9,SAS,Jeremy Sochan,sochaje01,Baylor,75610.0,True
+2022,10,WAS,Johnny Davis,davisjo06,Wisconsin,72499.0,True
+2022,11,NYK,Ousmane Dieng,diengou01,,,False
+2022,12,OKC,Jalen Williams,willija06,Santa Clara,70269.0,True
+2022,13,CHO,Jalen Duren,durenja01,Memphis,74777.0,True
+2022,14,CLE,Ochai Agbaji,agbajoc01,Kansas,65963.0,True
+2022,15,CHO,Mark Williams,willima07,Duke,73235.0,True
+2022,16,ATL,AJ Griffin,griffaj01,Duke,75269.0,True
+2022,17,HOU,Tari Eason,easonta01,LSU,72347.0,True
+2022,18,CHI,Dalen Terry,terryda01,Arizona,73763.0,True
+2022,19,MIN,Jake LaRavia,laravja01,Wake Forest,70559.0,True
+2022,20,SAS,Malaki Branham,branhma01,Ohio State,75266.0,True
+2022,21,DEN,Christian Braun,braunch01,Kansas,71920.0,True
+2022,22,MEM,Walker Kessler,kesslwa01,Auburn,72687.0,True
+2022,23,PHI,David Roddy,roddyda01,Colorado State,70907.0,True
+2022,24,MIL,MarJon Beauchamp,beaucma01,,,False
+2022,25,SAS,Blake Wesley,weslebl01,Notre Dame,75568.0,True
+2022,26,DAL,Wendell Moore Jr.,moorewe01,Duke,71625.0,True
+2022,27,MIA,Nikola Jović,jovicni01,,,False
+2022,28,GSW,Patrick Baldwin Jr.,baldwpa01,UW-Milwaukee,75440.0,True
+2022,29,MEM,TyTy Washington Jr.,washity02,Kentucky,75607.0,True
+2022,30,OKC,Peyton Watson,watsope01,UCLA,74892.0,True
+2022,31,IND,Andrew Nembhard,nembhan01,Gonzaga,66098.0,True
+2022,32,ORL,Caleb Houstan,houstca01,Michigan,74295.0,True
+2022,33,TOR,Christian Koloko,kolokch01,Arizona,71433.0,True
+2022,34,OKC,Jaylin Williams,willija07,Arkansas,73506.0,True
+2022,35,LAL,Max Christie,chrisma02,Michigan State,74644.0,True
+2022,36,POR,Gabriele Procida,prociga01,,,False
+2022,37,SAC,Jaden Hardy,hardyja02,,,False
+2022,38,SAS,Kennedy Chandler,chandke01,Tennessee,75638.0,True
+2022,39,CLE,Khalifa Diop,diopkh01,,,False
+2022,40,MIN,Bryce McGowens,mcgowbr01,Nebraska,74959.0,True
+2022,41,NOP,E.J. Liddell,liddeej01,Ohio State,70850.0,True
+2022,42,NYK,Trevor Keels,keelstr01,Duke,75273.0,True
+2022,43,LAC,Moussa Diabaté,diabamo01,Michigan,74304.0,True
+2022,44,ATL,Ryan Rollins,rolliry01,Toledo,72723.0,True
+2022,45,CHO,Josh Minott,minotjo01,Memphis,75027.0,True
+2022,46,DET,Ismael Kamagate,kamagis01,,,False
+2022,47,MEM,Vince Williams Jr.,willivi01,VCU,66115.0,True
+2022,48,MIN,Kendall Brown,brownke03,Baylor,75609.0,True
+2022,49,CLE,Isaiah Mobley,mobleis01,USC,71456.0,True
+2022,50,MIN,Matteo Spagnolo,spagnma01,,,False
+2022,51,GSW,Tyrese Martin,martity01,UConn,66292.0,True
+2022,52,NOP,Karlo Matković,matkoka01,,,False
+2022,53,BOS,JD Davison,davisjd01,Alabama,74810.0,True
+2022,54,WAS,Yannick Nzosa,nzosaya01,,,False
+2022,55,GSW,Gui Santos,santogu01,,,False
+2022,56,CLE,Luke Travers,travelu01,,,False
+2022,57,POR,Jabari Walker,walkeja01,Colorado,72492.0,True
+2022,58,IND,Hugo Besson,bessohu01,,,False
+2023,1,SAS,Victor Wembanyama,wembavi01,,,False
+2023,2,CHO,Brandon Miller,millebr02,Alabama,76221.0,True
+2023,3,POR,Scoot Henderson,hendesc01,,,False
+2023,4,HOU,Amen Thompson,thompam01,,,False
+2023,5,DET,Ausar Thompson,thompau01,,,False
+2023,6,ORL,Anthony Black,blackan01,Arkansas,76222.0,True
+2023,7,IND,Bilal Coulibaly,coulibi01,,,False
+2023,8,WAS,Jarace Walker,walkeja02,Houston,76099.0,True
+2023,9,UTA,Taylor Hendricks,hendrta01,Central Florida,76391.0,True
+2023,10,DAL,Cason Wallace,wallaca01,Kentucky,76477.0,True
+2023,11,ORL,Jett Howard,howarje01,Michigan,76486.0,True
+2023,12,OKC,Dereck Lively II,livelde01,Duke,76786.0,True
+2023,13,TOR,Gradey Dick,dickgr01,Kansas,77155.0,True
+2023,14,NOP,Jordan Hawkins,hawkijo01,UConn,74455.0,True
+2023,15,ATL,Kobe Bufkin,bufkiko01,Michigan,75135.0,True
+2023,16,UTA,Keyonte George,georgke01,Baylor,77282.0,True
+2023,17,LAL,Jalen Hood-Schifino,hoodsja01,Indiana,76975.0,True
+2023,18,MIA,Jaime Jaquez Jr.,jaqueja01,UCLA,70461.0,True
+2023,19,GSW,Brandin Podziemski,podzibr01,Santa Clara,74320.0,True
+2023,20,HOU,Cam Whitmore,whitmca01,Villanova,76487.0,True
+2023,21,BRK,Noah Clowney,clownno01,Alabama,77084.0,True
+2023,22,BRK,Dariq Whitehead,whiteda01,Duke,76787.0,True
+2023,23,POR,Kris Murray,murrakr01,Iowa,72239.0,True
+2023,24,SAC,Olivier-Maxence Prosper,prospol01,Marquette,72628.0,True
+2023,25,MEM,Marcus Sasser,sassema01,Houston,71234.0,True
+2023,26,IND,Ben Sheppard,sheppbe01,Belmont,70930.0,True
+2023,27,CHO,Nick Smith Jr.,smithni01,Arkansas,77081.0,True
+2023,28,UTA,Brice Sensabaugh,sensabr01,Ohio State,76972.0,True
+2023,29,IND,Julian Strawther,strawju01,Gonzaga,73562.0,True
+2023,30,LAC,Kobe Brown,brownko01,Missouri,70745.0,True
+2023,31,DET,James Nnaji,nnajija01,,,False
+2023,32,IND,Jalen Pickett,pickeja02,Penn State,65879.0,True
+2023,33,SAS,Leonard Miller,millele01,,,False
+2023,34,CHO,Colby Jones,jonesco02,Xavier,73082.0,True
+2023,35,BOS,Julian Phillips,phillju01,Tennessee,77450.0,True
+2023,36,ORL,Andre Jackson Jr.,jacksan01,UConn,72642.0,True
+2023,37,OKC,Hunter Tyson,tysonhu01,Clemson,65479.0,True
+2023,38,SAC,Jordan Walsh,walshjo01,Arkansas,76216.0,True
+2023,39,CHO,Mouhamed Gueye,gueyemo02,Washington State,74766.0,True
+2023,40,DEN,Maxwell Lewis,lewisma05,Pepperdine,75452.0,True
+2023,41,CHO,Amari Bailey,baileam01,UCLA,77480.0,True
+2023,42,WAS,Tristan Vukcevic,vukcetr01,,,False
+2023,43,POR,Rayan Rupert,ruperra01,,,False
+2023,44,SAS,Sidy Cissoko,cissosi01,,,False
+2023,45,MEM,GG Jackson II,jacksgg01,South Carolina,76398.0,True
+2023,46,ATL,Seth Lundy,lundyse01,Penn State,70825.0,True
+2023,47,LAL,Mojave King,kingmo01,,,False
+2023,48,LAC,Jordan Miller,millejo02,Miami (FL),66295.0,True
+2023,49,CLE,Emoni Bates,batesem01,Eastern Michigan,74778.0,True
+2023,50,OKC,Keyontae Johnson,johnske08,Kansas State,66097.0,True
+2023,51,BRK,Jalen Wilson,wilsoja03,Kansas,71925.0,True
+2023,52,PHO,Toumani Camara,camarto01,Dayton,70370.0,True
+2023,53,MIN,Jaylen Clark,clarkja02,UCLA,72365.0,True
+2023,54,SAC,Jalen Slawson,slawsja01,Furman University,65633.0,True
+2023,55,IND,Isaiah Wong,wongis01,Miami (FL),71889.0,True
+2023,56,MEM,Tarik Biberovic,biberta01,,,False
+2023,57,WAS,Trayce Jackson-Davis,jackstr02,Indiana,70880.0,True
+2023,58,MIL,Chris Livingston,livinch01,Kentucky,77395.0,True
+2024,1,ATL,Zaccharie Risacher,risacza01,,,False
+2024,2,WAS,Alex Sarr,sarral01,,,False
+2024,3,HOU,Reed Sheppard,sheppre01,Kentucky,78389.0,True
+2024,4,SAS,Stephon Castle,castlst01,UConn,77906.0,True
+2024,5,DET,Ron Holland,hollaro01,,,False
+2024,6,CHO,Tidjane Salaün,salauti01,,,False
+2024,7,POR,Donovan Clingan,clingdo01,UConn,76390.0,True
+2024,8,SAS,Rob Dillingham,dilliro01,Kentucky,79251.0,True
+2024,9,MEM,Zach Edey,edeyza01,Purdue,73174.0,True
+2024,10,UTA,Cody Williams,willico04,Colorado,78251.0,True
+2024,11,CHI,Matas Buzelis,buzelma01,,,False
+2024,12,OKC,Nikola Topić,topicni01,,,False
+2024,13,SAC,Devin Carter,cartede02,Providence,75553.0,True
+2024,14,POR,Bub Carrington,carrica01,Pitt,78198.0,True
+2024,15,MIA,Kel'el Ware,wareke01,Indiana,76698.0,True
+2024,16,PHI,Jared McCain,mccaija01,Duke,79354.0,True
+2024,17,LAL,Dalton Knecht,knechda01,Tennessee,75441.0,True
+2024,18,ORL,Tristan Da Silva,dasiltr01,Colorado,72333.0,True
+2024,19,TOR,Ja'Kobe Walter,walteja01,Baylor,78684.0,True
+2024,20,CLE,Jaylon Tyson,tysonja01,California,75153.0,True
+2024,21,NOP,Yves Missi,missiyv01,Baylor,77857.0,True
+2024,22,PHO,DaRon Holmes,holmeda01,Dayton,75202.0,True
+2024,23,MIL,AJ Johnson,johnsaj01,,,False
+2024,24,NYK,Kyshawn George,georgky01,Miami (FL),78097.0,True
+2024,25,NYK,Pacôme Dadiet,dadiepa01,,,False
+2024,26,WAS,Dillon Jones,jonesdi01,Weber State,72269.0,True
+2024,27,MIN,Terrence Shannon Jr.,shannte01,Illinois,71181.0,True
+2024,28,DEN,Ryan Dunn,dunnry01,Virginia,75875.0,True
+2024,29,UTA,Isaiah Collier,colliis01,USC,78201.0,True
+2024,30,BOS,Baylor Scheierman,scheiba01,Creighton,71996.0,True
+2024,31,TOR,Jonathan Mogbo,mogbojo01,San Francisco,77296.0,True
+2024,32,UTA,Kyle Filipowski,filipky01,Duke,76378.0,True
+2024,33,MIL,Tyler Smith,smithty02,,,False
+2024,34,POR,Tyler Kolek,kolekty01,Marquette,73416.0,True
+2024,35,SAS,Johnny Furphy,furphjo01,Kansas,78860.0,True
+2024,36,IND,Juan Nunez,nunezju01,,,False
+2024,37,MIN,Bobi Klintman,klintbo01,,,False
+2024,38,NYK,Ajay Mitchell,mitchaj01,UC Santa Barbara,74476.0,True
+2024,39,MEM,Jaylen Wells,wellsja01,Washington State,78995.0,True
+2024,40,POR,Oso Ighodaro,ighodos01,Marquette,72926.0,True
+2024,41,PHI,Adem Bona,bonaad01,UCLA,77481.0,True
+2024,42,CHO,KJ Simpson,simpskj01,Colorado,75622.0,True
+2024,43,MIA,Nikola Djurisic,djurini01,,,False
+2024,44,HOU,Pelle Larsson,larsspe01,Arizona,73366.0,True
+2024,45,SAC,Jamal Shead,sheadja01,Houston,72757.0,True
+2024,46,LAC,Cam Christie,chrisca02,Minnesota,78827.0,True
+2024,47,ORL,Antonio Reeves,reevean01,Kentucky,71330.0,True
+2024,48,SAS,Harrison Ingram,ingraha01,UNC,74447.0,True
+2024,49,IND,Tristen Newton,newtotr01,UConn,71620.0,True
+2024,50,IND,Enrique Freeman,freemen01,University of Akron,71820.0,True
+2024,51,NYK,Melvin Ajinça,ajincme01,,,False
+2024,52,GSW,Quinten Post,postqu01,Boston College,71576.0,True
+2024,53,DET,Cam Spencer,spencca01,UConn,71803.0,True
+2024,54,BOS,Anton Watson,watsoan02,Gonzaga,70692.0,True
+2024,55,LAL,Bronny James,jamesbr02,USC,79191.0,True
+2024,56,PHO,Kevin McCullar Jr.,mcculke01,Kansas,68379.0,True
+2024,57,MEM,Ulrich Chomche,chomcul01,,,False
+2024,58,DAL,Ariel Hukporti,hukpoar01,,,False
+2024,59,PHI,,,,,False
+2024,60,PHO,,,,,False
+2025,1,DAL,Cooper Flagg,flaggco01,Duke,127998.0,True
+2025,2,SAS,Dylan Harper,harpedy01,Rutgers University,128154.0,True
+2025,3,PHI,VJ Edgecombe,edgecvj01,Baylor,127346.0,True
+2025,4,CHO,Kon Knueppel,knuepko01,Duke,126925.0,True
+2025,5,UTA,Ace Bailey,baileac01,Rutgers University,128153.0,True
+2025,6,WAS,Tre Johnson,johnstr03,Texas,126599.0,True
+2025,7,NOP,Jeremiah Fears,fearsje01,Oklahoma,127671.0,True
+2025,8,BRK,Egor Dëmin,demineg01,BYU,127283.0,True
+2025,9,TOR,Collin Murray-Boyles,murraco01,South Carolina,79239.0,True
+2025,10,HOU,Khaman Maluach,maluakh01,Duke,126927.0,True
+2025,11,POR,Cedric Coward,cowarce01,Washington State,75874.0,True
+2025,12,CHI,Noa Essengue,essenno01,,,False
+2025,13,ATL,Derik Queen,queende01,Maryland,126706.0,True
+2025,14,SAS,Carter Bryant,bryanca01,Arizona,127425.0,True
+2025,15,OKC,Thomas Sorber,sorbeth01,Georgetown,128030.0,True
+2025,16,MEM,Yang Hansen,yangha01,,,False
+2025,17,MIN,Joan Beringer,berinjo01,,,False
+2025,18,WAS,Walter Clayton,claytwa01,Florida,74375.0,True
+2025,19,BRK,Nolan Traoré,traorno01,,,False
+2025,20,MIA,Kasparas Jakučionis,jakucka01,Illinois,127575.0,True
+2025,21,UTA,Will Riley,rileywi01,Illinois,127572.0,True
+2025,22,ATL,Drake Powell,poweldr01,UNC,126665.0,True
+2025,23,IND,Asa Newell,newelas01,Georgia,127550.0,True
+2025,24,OKC,Nique Clifford,cliffni01,Colorado State,72334.0,True
+2025,25,ORL,Jase Richardson,richaja02,Michigan State,126552.0,True
+2025,26,BRK,Ben Saraf,sarafbe01,,,False
+2025,27,BRK,Danny Wolf,wolfda01,Michigan,76635.0,True
+2025,28,BOS,Hugo González,gonzahu01,,,False
+2025,29,PHO,Liam McNeeley,mcneeli01,UConn,127322.0,True
+2025,30,LAC,Yanic Konan Niederhäuser,konanya01,Penn State,76700.0,True
+2025,31,MIN,Rasheer Fleming,flemira01,Saint Joseph's,75882.0,True
+2025,32,BOS,Noah Penda,pendano01,,,False
+2025,33,CHO,Sion James,jamessi01,Duke,74127.0,True
+2025,34,CHO,Ryan Kalkbrenner,kalkbry01,Creighton,72701.0,True
+2025,35,PHI,Johni Broome,broomjo01,Auburn,73027.0,True
+2025,36,BRK,Adou Thiero,thierad01,Arkansas,77394.0,True
+2025,37,DET,Chaz Lanier,laniech01,Tennessee,72930.0,True
+2025,38,SAS,Kam Jones,joneska03,Marquette,74844.0,True
+2025,39,TOR,Alijah Martin,martial01,Florida,73134.0,True
+2025,40,WAS,Micah Peavy,peavymi01,Georgetown,73292.0,True
+2025,41,GSW,Koby Brea,breako01,Kentucky,73256.0,True
+2025,42,SAC,Maxime Raynaud,raynama01,Stanford,74448.0,True
+2025,43,UTA,Jamir Watkins,watkija01,Florida State,73872.0,True
+2025,44,OKC,Brooks Barnhizer,barnhbr01,Northwestern,74691.0,True
+2025,45,CHI,Rocco Zikarsky,zikarro01,,,False
+2025,46,ORL,Amari Williams,william01,Kentucky,73458.0,True
+2025,47,MIL,Bogoljub Markovic,markobo01,,,False
+2025,48,MEM,Javon Small,smallja01,West Virginia,74489.0,True
+2025,49,CLE,Tyrese Proctor,proctty01,Duke,77231.0,True
+2025,50,NYK,Kobe Sanders,sandeko01,Nevada,73493.0,True
+2025,51,LAC,Mohamed Diawara,diawamo01,,,False
+2025,52,PHO,Alex Toohey,tooheal01,,,False
+2025,53,UTA,John Tonje,tonjejo01,Wisconsin,71519.0,True
+2025,54,IND,Taelon Peter,peterta01,Liberty,73519.0,True
+2025,55,LAL,Lachlan Olbrich,olbrila01,,,False
+2025,56,MEM,Will Richard,richawi02,Florida,75196.0,True
+2025,57,ORL,Max Shulga,shulgma01,VCU,73607.0,True
+2025,58,CLE,Saliou Niang,niangsa01,,,False
+2025,59,HOU,Jahmai Mashack,mashaja01,Tennessee,74899.0,True
+2025,60,NYK,,,,,False
+2026,1,WAS,AJ Dybantsa,dybanaj01,BYU,134465.0,True
+2026,2,UTA,Darryn Peterson,peterda02,Kansas,134193.0,True
+2026,3,MEM,Cameron Boozer,boozeca02,Duke,134971.0,True
+2026,4,CHI,Caleb Wilson,wilsoca01,UNC,133811.0,True
+2026,5,LAC,Keaton Wagler,wagleke01,Illinois,134560.0,True
+2026,6,BRK,Mikel Brown Jr.,brownmi02,Louisville,134715.0,True
+2026,7,SAC,Darius Acuff Jr.,acuffda01,Arkansas,137661.0,True
+2026,8,ATL,Kingston Flemings,flemiki01,Houston,133884.0,True
+2026,9,DAL,Morez Johnson Jr.,johnsmo01,Michigan,127577.0,True
+2026,10,MIL,Brayden Burries,burribr01,Arizona,133777.0,True
+2026,11,GSW,Yaxel Lendeborg,lendeya01,Michigan,78699.0,True
+2026,12,OKC,Aday Mara,maraad01,Michigan,78229.0,True
+2026,13,MIA,Nate Ament,amentna01,Tennessee,134712.0,True
+2026,14,CHO,Hannes Steinbach,steinha02,Washington,135114.0,True
+2026,15,CHI,Dailyn Swain,swainda01,Texas,78002.0,True
+2026,16,MEM,Bennett Stirtz,stirtbe01,Iowa,128048.0,True
+2026,17,OKC,Ebuka Okorie,okorieb01,Stanford,134537.0,True
+2026,18,CHO,Christian Anderson Jr.,anderch02,Texas Tech,127700.0,True
+2026,19,TOR,Allen Graves,graveal01,Santa Clara,126989.0,True
+2026,20,SAS,Jayden Quaintance,quainja01,Kentucky,127470.0,True
+2026,21,DET,Karim López,lopezka01,,,False
+2026,22,PHI,Labaron Philon Jr.,philola01,Alabama,127235.0,True
+2026,23,ATL,Zuby Ejiofor,ejiofzu01,St. John's,77145.0,True
+2026,24,NYK,Cameron Carr,carrca01,Baylor,78279.0,True
+2026,25,LAL,Sergio de Larrea,delarse01,,,False
+2026,26,DEN,Tarris Reed Jr.,reedjta01,UConn,77482.0,True
+2026,27,BOS,Chris Cenac Jr.,cenacch01,Houston,133882.0,True
+2026,28,MIN,Joshua Jefferson,jeffejo01,Iowa State,77391.0,True
+2026,29,CLE,Alex Karaban,karabal01,UConn,76473.0,True
+2026,30,DAL,Koa Peat,peatko01,Arizona,133775.0,True
+2026,31,NYK,Bruce Thornton,thornbr01,Ohio State,76969.0,True
+2026,32,MEM,Richie Saunders,saundri01,BYU,76396.0,True
+2026,33,BRK,Isaiah Evans,evansis01,Duke,126924.0,True
+2026,34,SAC,Meleek Thomas,thomame01,Arkansas,134158.0,True
+2026,35,SAS,Trevon Brazile,brazitr01,Arkansas,75756.0,True
+2026,36,LAC,Baba Miller,milleba01,Cincinnati,76839.0,True
+2026,37,OKC,Ryan Conwell,conwery01,Louisville,75878.0,True
+2026,38,CHI,Braden Smith,smithbr01,Purdue,76196.0,True
+2026,39,HOU,Jack Kayil,kayilja01,,,False
+2026,40,BOS,Dillon Mitchell,mitchdi01,St. John's,76429.0,True
+2026,41,MIA,Otega Oweh,owehot01,Kentucky,76600.0,True
+2026,42,SAS,Ja'Kobi Gillespie,gilleja02,Tennessee,76218.0,True
+2026,43,BRK,Tyler Bilodeau,bilodty01,UCLA,77100.0,True
+2026,44,SAS,Maliq Brown,brownma05,Duke,77128.0,True
+2026,45,SAC,Emanuel Sharp,sharpem01,Houston,76775.0,True
+2026,46,ORL,Felix Okpara,okparfe01,Tennessee,76612.0,True
+2026,47,PHO,Tyler Nickel,nickety01,Vanderbilt,76761.0,True
+2026,48,DAL,Tobi Lawal,lawalto01,Virginia Tech,77026.0,True
+2026,49,DEN,Bryce Hopkins,hopkibr01,St. John's,75605.0,True
+2026,50,TOR,Jaden Bradley,bradlja02,Arizona,77082.0,True
+2026,51,WAS,Izaiyah Nelson,nelsoiz01,South Florida,75949.0,True
+2026,52,LAC,Henri Veesaar,veesahe01,UNC,76607.0,True
+2026,53,HOU,Ugonna Onyenso,onyenug01,Virginia,77028.0,True
+2026,54,GSW,Lajae Jones,jonesla03,Florida State,76910.0,True
+2026,55,NYK,Nick Martinelli,martini01,Northwestern,76952.0,True
+2026,56,CHI,Vsevolod Ishchenko,ishchvs01,,,False
+2026,57,ATL,Narcisse Ngoy,ngoyna01,,,False
+2026,58,NOP,Jaron Pierre Jr.,pierrja01,SMU,73069.0,True
+2026,59,MIN,Trey Kaufman-Renn,kaufmtr01,Purdue,74771.0,True
+2026,60,WAS,Malique Lewis,lewisma06,,,False

@@ -1,0 +1,1232 @@
+{
+  "holdout_2026": [
+    {
+      "modelo": "Classe majoritária",
+      "acuracia_faixa": 0.7,
+      "acuracia_balanceada": 0.25,
+      "acuracia_faixa_pela_posicao": 0.7,
+      "mae_escolha": 31.888889,
+      "spearman_escolha": null
+    },
+    {
+      "modelo": "Mamdani (especialista)",
+      "acuracia_faixa": 0.772222,
+      "acuracia_balanceada": 0.489164,
+      "acuracia_faixa_pela_posicao": 0.733333,
+      "mae_escolha": 10.907407,
+      "spearman_escolha": 0.802089
+    },
+    {
+      "modelo": "Mamdani sem idade",
+      "acuracia_faixa": 0.694444,
+      "acuracia_balanceada": 0.405525,
+      "acuracia_faixa_pela_posicao": 0.644444,
+      "mae_escolha": 16.722222,
+      "spearman_escolha": 0.585533
+    },
+    {
+      "modelo": "Takagi-Sugeno (FCM)",
+      "acuracia_faixa": 0.777778,
+      "acuracia_balanceada": 0.514652,
+      "acuracia_faixa_pela_posicao": 0.75,
+      "mae_escolha": 11.203704,
+      "spearman_escolha": 0.748069
+    },
+    {
+      "modelo": "Regressão linear",
+      "acuracia_faixa": 0.777778,
+      "acuracia_balanceada": 0.514652,
+      "acuracia_faixa_pela_posicao": 0.75,
+      "mae_escolha": 11.574074,
+      "spearman_escolha": 0.736587
+    },
+    {
+      "modelo": "Random Forest",
+      "acuracia_faixa": 0.761111,
+      "acuracia_balanceada": 0.493437,
+      "acuracia_faixa_pela_posicao": 0.7,
+      "mae_escolha": 11.425926,
+      "spearman_escolha": 0.81341
+    },
+    {
+      "modelo": "Somente BPM",
+      "acuracia_faixa": 0.655556,
+      "acuracia_balanceada": 0.423382,
+      "acuracia_faixa_pela_posicao": 0.638889,
+      "mae_escolha": 21.0,
+      "spearman_escolha": 0.243268
+    },
+    {
+      "modelo": "Somente idade",
+      "acuracia_faixa": 0.738889,
+      "acuracia_balanceada": 0.437882,
+      "acuracia_faixa_pela_posicao": 0.705556,
+      "mae_escolha": 13.777778,
+      "spearman_escolha": 0.66648
+    }
+  ],
+  "validacao_cruzada_por_ano": [
+    {
+      "modelo": "Classe majoritária",
+      "acuracia_faixa": 0.768483,
+      "acuracia_balanceada": 0.25,
+      "acuracia_faixa_pela_posicao": 0.768483,
+      "mae_escolha": 31.95705,
+      "spearman_escolha": null
+    },
+    {
+      "modelo": "Mamdani (especialista)",
+      "acuracia_faixa": 0.794952,
+      "acuracia_balanceada": 0.532087,
+      "acuracia_faixa_pela_posicao": 0.801191,
+      "mae_escolha": 12.382391,
+      "spearman_escolha": 0.684886
+    },
+    {
+      "modelo": "Mamdani sem idade",
+      "acuracia_faixa": 0.682269,
+      "acuracia_balanceada": 0.329898,
+      "acuracia_faixa_pela_posicao": 0.682291,
+      "mae_escolha": 23.618661,
+      "spearman_escolha": 0.23093
+    },
+    {
+      "modelo": "Takagi-Sugeno (FCM)",
+      "acuracia_faixa": 0.78086,
+      "acuracia_balanceada": 0.506151,
+      "acuracia_faixa_pela_posicao": 0.795275,
+      "mae_escolha": 13.044886,
+      "spearman_escolha": 0.65528
+    },
+    {
+      "modelo": "Regressão linear",
+      "acuracia_faixa": 0.781308,
+      "acuracia_balanceada": 0.510154,
+      "acuracia_faixa_pela_posicao": 0.794257,
+      "mae_escolha": 13.405917,
+      "spearman_escolha": 0.63156
+    },
+    {
+      "modelo": "Random Forest",
+      "acuracia_faixa": 0.79208,
+      "acuracia_balanceada": 0.536962,
+      "acuracia_faixa_pela_posicao": 0.78791,
+      "mae_escolha": 13.661727,
+      "spearman_escolha": 0.609544
+    },
+    {
+      "modelo": "Somente BPM",
+      "acuracia_faixa": 0.681081,
+      "acuracia_balanceada": 0.349515,
+      "acuracia_faixa_pela_posicao": 0.678226,
+      "mae_escolha": 24.405359,
+      "spearman_escolha": 0.120805
+    },
+    {
+      "modelo": "Somente idade",
+      "acuracia_faixa": 0.765766,
+      "acuracia_balanceada": 0.47894,
+      "acuracia_faixa_pela_posicao": 0.758696,
+      "mae_escolha": 16.206415,
+      "spearman_escolha": 0.476409
+    }
+  ],
+  "validacao_cruzada_desvio": [
+    {
+      "modelo": "Classe majoritária",
+      "acuracia_faixa": 0.046825,
+      "acuracia_balanceada": 0.0,
+      "acuracia_faixa_pela_posicao": 0.046825,
+      "mae_escolha": 1.515745,
+      "spearman_escolha": null
+    },
+    {
+      "modelo": "Mamdani (especialista)",
+      "acuracia_faixa": 0.017773,
+      "acuracia_balanceada": 0.034255,
+      "acuracia_faixa_pela_posicao": 0.050079,
+      "mae_escolha": 1.604673,
+      "spearman_escolha": 0.126301
+    },
+    {
+      "modelo": "Mamdani sem idade",
+      "acuracia_faixa": 0.030881,
+      "acuracia_balanceada": 0.064111,
+      "acuracia_faixa_pela_posicao": 0.039286,
+      "mae_escolha": 4.024025,
+      "spearman_escolha": 0.29895
+    },
+    {
+      "modelo": "Takagi-Sugeno (FCM)",
+      "acuracia_faixa": 0.010574,
+      "acuracia_balanceada": 0.060383,
+      "acuracia_faixa_pela_posicao": 0.047857,
+      "mae_escolha": 1.646565,
+      "spearman_escolha": 0.130276
+    },
+    {
+      "modelo": "Regressão linear",
+      "acuracia_faixa": 0.010021,
+      "acuracia_balanceada": 0.072462,
+      "acuracia_faixa_pela_posicao": 0.047551,
+      "mae_escolha": 1.669626,
+      "spearman_escolha": 0.155558
+    },
+    {
+      "modelo": "Random Forest",
+      "acuracia_faixa": 0.028506,
+      "acuracia_balanceada": 0.083682,
+      "acuracia_faixa_pela_posicao": 0.059655,
+      "mae_escolha": 2.135727,
+      "spearman_escolha": 0.182888
+    },
+    {
+      "modelo": "Somente BPM",
+      "acuracia_faixa": 0.070306,
+      "acuracia_balanceada": 0.058439,
+      "acuracia_faixa_pela_posicao": 0.040688,
+      "mae_escolha": 2.154523,
+      "spearman_escolha": 0.122799
+    },
+    {
+      "modelo": "Somente idade",
+      "acuracia_faixa": 0.032588,
+      "acuracia_balanceada": 0.039836,
+      "acuracia_faixa_pela_posicao": 0.046949,
+      "mae_escolha": 3.678656,
+      "spearman_escolha": 0.291161
+    }
+  ],
+  "validacao_cruzada_cada_ano": [
+    {
+      "modelo": "Classe majoritária",
+      "ano_teste": 2022,
+      "acuracia_faixa": 0.827309,
+      "acuracia_balanceada": 0.25,
+      "acuracia_faixa_pela_posicao": 0.827309,
+      "mae_escolha": 34.232558,
+      "spearman_escolha": null
+    },
+    {
+      "modelo": "Classe majoritária",
+      "ano_teste": 2023,
+      "acuracia_faixa": 0.790909,
+      "acuracia_balanceada": 0.25,
+      "acuracia_faixa_pela_posicao": 0.790909,
+      "mae_escolha": 30.673913,
+      "spearman_escolha": null
+    },
+    {
+      "modelo": "Classe majoritária",
+      "ano_teste": 2024,
+      "acuracia_faixa": 0.766304,
+      "acuracia_balanceada": 0.25,
+      "acuracia_faixa_pela_posicao": 0.766304,
+      "mae_escolha": 30.511628,
+      "spearman_escolha": null
+    },
+    {
+      "modelo": "Classe majoritária",
+      "ano_teste": 2025,
+      "acuracia_faixa": 0.757895,
+      "acuracia_balanceada": 0.25,
+      "acuracia_faixa_pela_posicao": 0.757895,
+      "mae_escolha": 32.478261,
+      "spearman_escolha": null
+    },
+    {
+      "modelo": "Classe majoritária",
+      "ano_teste": 2026,
+      "acuracia_faixa": 0.7,
+      "acuracia_balanceada": 0.25,
+      "acuracia_faixa_pela_posicao": 0.7,
+      "mae_escolha": 31.888889,
+      "spearman_escolha": null
+    },
+    {
+      "modelo": "Mamdani (especialista)",
+      "ano_teste": 2022,
+      "acuracia_faixa": 0.787149,
+      "acuracia_balanceada": 0.57718,
+      "acuracia_faixa_pela_posicao": 0.871486,
+      "mae_escolha": 13.44186,
+      "spearman_escolha": 0.571911
+    },
+    {
+      "modelo": "Mamdani (especialista)",
+      "ano_teste": 2023,
+      "acuracia_faixa": 0.8,
+      "acuracia_balanceada": 0.549731,
+      "acuracia_faixa_pela_posicao": 0.818182,
+      "mae_escolha": 13.565217,
+      "spearman_escolha": 0.637967
+    },
+    {
+      "modelo": "Mamdani (especialista)",
+      "ano_teste": 2024,
+      "acuracia_faixa": 0.820652,
+      "acuracia_balanceada": 0.534638,
+      "acuracia_faixa_pela_posicao": 0.793478,
+      "mae_escolha": 13.627907,
+      "spearman_escolha": 0.575473
+    },
+    {
+      "modelo": "Mamdani (especialista)",
+      "ano_teste": 2025,
+      "acuracia_faixa": 0.794737,
+      "acuracia_balanceada": 0.509725,
+      "acuracia_faixa_pela_posicao": 0.789474,
+      "mae_escolha": 10.369565,
+      "spearman_escolha": 0.836989
+    },
+    {
+      "modelo": "Mamdani (especialista)",
+      "ano_teste": 2026,
+      "acuracia_faixa": 0.772222,
+      "acuracia_balanceada": 0.489164,
+      "acuracia_faixa_pela_posicao": 0.733333,
+      "mae_escolha": 10.907407,
+      "spearman_escolha": 0.802089
+    },
+    {
+      "modelo": "Mamdani sem idade",
+      "ano_teste": 2022,
+      "acuracia_faixa": 0.650602,
+      "acuracia_balanceada": 0.315812,
+      "acuracia_faixa_pela_posicao": 0.738956,
+      "mae_escolha": 24.534884,
+      "spearman_escolha": 0.503149
+    },
+    {
+      "modelo": "Mamdani sem idade",
+      "ano_teste": 2023,
+      "acuracia_faixa": 0.659091,
+      "acuracia_balanceada": 0.243458,
+      "acuracia_faixa_pela_posicao": 0.663636,
+      "mae_escolha": 27.304348,
+      "spearman_escolha": -0.033152
+    },
+    {
+      "modelo": "Mamdani sem idade",
+      "ano_teste": 2024,
+      "acuracia_faixa": 0.728261,
+      "acuracia_balanceada": 0.379369,
+      "acuracia_faixa_pela_posicao": 0.706522,
+      "mae_escolha": 24.488372,
+      "spearman_escolha": -0.055581
+    },
+    {
+      "modelo": "Mamdani sem idade",
+      "ano_teste": 2025,
+      "acuracia_faixa": 0.678947,
+      "acuracia_balanceada": 0.305325,
+      "acuracia_faixa_pela_posicao": 0.657895,
+      "mae_escolha": 25.043478,
+      "spearman_escolha": 0.154702
+    },
+    {
+      "modelo": "Mamdani sem idade",
+      "ano_teste": 2026,
+      "acuracia_faixa": 0.694444,
+      "acuracia_balanceada": 0.405525,
+      "acuracia_faixa_pela_posicao": 0.644444,
+      "mae_escolha": 16.722222,
+      "spearman_escolha": 0.585533
+    },
+    {
+      "modelo": "Takagi-Sugeno (FCM)",
+      "ano_teste": 2022,
+      "acuracia_faixa": 0.779116,
+      "acuracia_balanceada": 0.599332,
+      "acuracia_faixa_pela_posicao": 0.871486,
+      "mae_escolha": 13.581395,
+      "spearman_escolha": 0.495915
+    },
+    {
+      "modelo": "Takagi-Sugeno (FCM)",
+      "ano_teste": 2023,
+      "acuracia_faixa": 0.786364,
+      "acuracia_balanceada": 0.507269,
+      "acuracia_faixa_pela_posicao": 0.804545,
+      "mae_escolha": 13.869565,
+      "spearman_escolha": 0.653694
+    },
+    {
+      "modelo": "Takagi-Sugeno (FCM)",
+      "ano_teste": 2024,
+      "acuracia_faixa": 0.766304,
+      "acuracia_balanceada": 0.43826,
+      "acuracia_faixa_pela_posicao": 0.76087,
+      "mae_escolha": 15.069767,
+      "spearman_escolha": 0.563755
+    },
+    {
+      "modelo": "Takagi-Sugeno (FCM)",
+      "ano_teste": 2025,
+      "acuracia_faixa": 0.794737,
+      "acuracia_balanceada": 0.471239,
+      "acuracia_faixa_pela_posicao": 0.789474,
+      "mae_escolha": 11.5,
+      "spearman_escolha": 0.814969
+    },
+    {
+      "modelo": "Takagi-Sugeno (FCM)",
+      "ano_teste": 2026,
+      "acuracia_faixa": 0.777778,
+      "acuracia_balanceada": 0.514652,
+      "acuracia_faixa_pela_posicao": 0.75,
+      "mae_escolha": 11.203704,
+      "spearman_escolha": 0.748069
+    },
+    {
+      "modelo": "Regressão linear",
+      "ano_teste": 2022,
+      "acuracia_faixa": 0.791165,
+      "acuracia_balanceada": 0.632292,
+      "acuracia_faixa_pela_posicao": 0.871486,
+      "mae_escolha": 14.72093,
+      "spearman_escolha": 0.415104
+    },
+    {
+      "modelo": "Regressão linear",
+      "ano_teste": 2023,
+      "acuracia_faixa": 0.781818,
+      "acuracia_balanceada": 0.489609,
+      "acuracia_faixa_pela_posicao": 0.804545,
+      "mae_escolha": 14.173913,
+      "spearman_escolha": 0.643443
+    },
+    {
+      "modelo": "Regressão linear",
+      "ano_teste": 2024,
+      "acuracia_faixa": 0.766304,
+      "acuracia_balanceada": 0.454344,
+      "acuracia_faixa_pela_posicao": 0.766304,
+      "mae_escolha": 14.930233,
+      "spearman_escolha": 0.551308
+    },
+    {
+      "modelo": "Regressão linear",
+      "ano_teste": 2025,
+      "acuracia_faixa": 0.789474,
+      "acuracia_balanceada": 0.459875,
+      "acuracia_faixa_pela_posicao": 0.778947,
+      "mae_escolha": 11.630435,
+      "spearman_escolha": 0.811358
+    },
+    {
+      "modelo": "Regressão linear",
+      "ano_teste": 2026,
+      "acuracia_faixa": 0.777778,
+      "acuracia_balanceada": 0.514652,
+      "acuracia_faixa_pela_posicao": 0.75,
+      "mae_escolha": 11.574074,
+      "spearman_escolha": 0.736587
+    },
+    {
+      "modelo": "Random Forest",
+      "ano_teste": 2022,
+      "acuracia_faixa": 0.795181,
+      "acuracia_balanceada": 0.666793,
+      "acuracia_faixa_pela_posicao": 0.86747,
+      "mae_escolha": 14.883721,
+      "spearman_escolha": 0.419341
+    },
+    {
+      "modelo": "Random Forest",
+      "ano_teste": 2023,
+      "acuracia_faixa": 0.768182,
+      "acuracia_balanceada": 0.48937,
+      "acuracia_faixa_pela_posicao": 0.8,
+      "mae_escolha": 15.086957,
+      "spearman_escolha": 0.5441
+    },
+    {
+      "modelo": "Random Forest",
+      "ano_teste": 2024,
+      "acuracia_faixa": 0.804348,
+      "acuracia_balanceada": 0.461721,
+      "acuracia_faixa_pela_posicao": 0.782609,
+      "mae_escolha": 15.651163,
+      "spearman_escolha": 0.476642
+    },
+    {
+      "modelo": "Random Forest",
+      "ano_teste": 2025,
+      "acuracia_faixa": 0.831579,
+      "acuracia_balanceada": 0.573487,
+      "acuracia_faixa_pela_posicao": 0.789474,
+      "mae_escolha": 11.26087,
+      "spearman_escolha": 0.794226
+    },
+    {
+      "modelo": "Random Forest",
+      "ano_teste": 2026,
+      "acuracia_faixa": 0.761111,
+      "acuracia_balanceada": 0.493437,
+      "acuracia_faixa_pela_posicao": 0.7,
+      "mae_escolha": 11.425926,
+      "spearman_escolha": 0.81341
+    },
+    {
+      "modelo": "Somente BPM",
+      "ano_teste": 2022,
+      "acuracia_faixa": 0.795181,
+      "acuracia_balanceada": 0.341956,
+      "acuracia_faixa_pela_posicao": 0.746988,
+      "mae_escolha": 24.418605,
+      "spearman_escolha": 0.249304
+    },
+    {
+      "modelo": "Somente BPM",
+      "ano_teste": 2023,
+      "acuracia_faixa": 0.686364,
+      "acuracia_balanceada": 0.267951,
+      "acuracia_faixa_pela_posicao": 0.668182,
+      "mae_escolha": 26.826087,
+      "spearman_escolha": 0.036114
+    },
+    {
+      "modelo": "Somente BPM",
+      "ano_teste": 2024,
+      "acuracia_faixa": 0.663043,
+      "acuracia_balanceada": 0.38339,
+      "acuracia_faixa_pela_posicao": 0.673913,
+      "mae_escolha": 24.325581,
+      "spearman_escolha": -0.024836
+    },
+    {
+      "modelo": "Somente BPM",
+      "ano_teste": 2025,
+      "acuracia_faixa": 0.605263,
+      "acuracia_balanceada": 0.330893,
+      "acuracia_faixa_pela_posicao": 0.663158,
+      "mae_escolha": 25.456522,
+      "spearman_escolha": 0.100175
+    },
+    {
+      "modelo": "Somente BPM",
+      "ano_teste": 2026,
+      "acuracia_faixa": 0.655556,
+      "acuracia_balanceada": 0.423382,
+      "acuracia_faixa_pela_posicao": 0.638889,
+      "mae_escolha": 21.0,
+      "spearman_escolha": 0.243268
+    },
+    {
+      "modelo": "Somente idade",
+      "ano_teste": 2022,
+      "acuracia_faixa": 0.759036,
+      "acuracia_balanceada": 0.486598,
+      "acuracia_faixa_pela_posicao": 0.823293,
+      "mae_escolha": 22.232558,
+      "spearman_escolha": 0.055825
+    },
+    {
+      "modelo": "Somente idade",
+      "ano_teste": 2023,
+      "acuracia_faixa": 0.731818,
+      "acuracia_balanceada": 0.436995,
+      "acuracia_faixa_pela_posicao": 0.777273,
+      "mae_escolha": 16.26087,
+      "spearman_escolha": 0.405483
+    },
+    {
+      "modelo": "Somente idade",
+      "ano_teste": 2024,
+      "acuracia_faixa": 0.804348,
+      "acuracia_balanceada": 0.518269,
+      "acuracia_faixa_pela_posicao": 0.766304,
+      "mae_escolha": 16.0,
+      "spearman_escolha": 0.432683
+    },
+    {
+      "modelo": "Somente idade",
+      "ano_teste": 2025,
+      "acuracia_faixa": 0.794737,
+      "acuracia_balanceada": 0.514957,
+      "acuracia_faixa_pela_posicao": 0.721053,
+      "mae_escolha": 12.76087,
+      "spearman_escolha": 0.821575
+    },
+    {
+      "modelo": "Somente idade",
+      "ano_teste": 2026,
+      "acuracia_faixa": 0.738889,
+      "acuracia_balanceada": 0.437882,
+      "acuracia_faixa_pela_posicao": 0.705556,
+      "mae_escolha": 13.777778,
+      "spearman_escolha": 0.66648
+    }
+  ],
+  "bootstrap_2026": [
+    {
+      "modelo": "Mamdani (especialista)",
+      "n_escolhidos": 54,
+      "mae_escolha": 10.907407,
+      "mae_ic95_inf": 8.759259,
+      "mae_ic95_sup": 13.222685,
+      "spearman_escolha": 0.802089,
+      "spearman_ic95_inf": 0.651822,
+      "spearman_ic95_sup": 0.890575
+    },
+    {
+      "modelo": "Takagi-Sugeno (FCM)",
+      "n_escolhidos": 54,
+      "mae_escolha": 11.203704,
+      "mae_ic95_inf": 8.777778,
+      "mae_ic95_sup": 13.962963,
+      "spearman_escolha": 0.748069,
+      "spearman_ic95_inf": 0.561515,
+      "spearman_ic95_sup": 0.860841
+    },
+    {
+      "modelo": "Regressão linear",
+      "n_escolhidos": 54,
+      "mae_escolha": 11.574074,
+      "mae_ic95_inf": 9.166667,
+      "mae_ic95_sup": 14.37037,
+      "spearman_escolha": 0.736587,
+      "spearman_ic95_inf": 0.551225,
+      "spearman_ic95_sup": 0.851638
+    },
+    {
+      "modelo": "Random Forest",
+      "n_escolhidos": 54,
+      "mae_escolha": 11.425926,
+      "mae_ic95_inf": 9.258796,
+      "mae_ic95_sup": 13.814815,
+      "spearman_escolha": 0.81341,
+      "spearman_ic95_inf": 0.706754,
+      "spearman_ic95_sup": 0.87236
+    }
+  ],
+  "bootstrap_2026_diferencas": [
+    {
+      "modelo": "Takagi-Sugeno (FCM)",
+      "referencia": "Mamdani (especialista)",
+      "diferenca_mae": 0.296296,
+      "ic95_inf": -1.092593,
+      "ic95_sup": 2.018981,
+      "prob_diferenca_nao_positiva": 0.367
+    },
+    {
+      "modelo": "Regressão linear",
+      "referencia": "Mamdani (especialista)",
+      "diferenca_mae": 0.666667,
+      "ic95_inf": -0.740741,
+      "ic95_sup": 2.370833,
+      "prob_diferenca_nao_positiva": 0.2045
+    },
+    {
+      "modelo": "Random Forest",
+      "referencia": "Mamdani (especialista)",
+      "diferenca_mae": 0.518519,
+      "ic95_inf": -1.315278,
+      "ic95_sup": 2.333333,
+      "prob_diferenca_nao_positiva": 0.2945
+    }
+  ],
+  "operadores": [
+    {
+      "conectivo_e": "min",
+      "implicacao": "min",
+      "agregacao": "max",
+      "adotado": false,
+      "maior_queda": 4.671382,
+      "acuracia_faixa": 0.798024,
+      "acuracia_balanceada": 0.498947,
+      "acuracia_faixa_pela_posicao": 0.795379,
+      "mae_escolha": 13.198812,
+      "spearman_escolha": 0.6457
+    },
+    {
+      "conectivo_e": "min",
+      "implicacao": "min",
+      "agregacao": "soma",
+      "adotado": false,
+      "maior_queda": 4.642121,
+      "acuracia_faixa": 0.80186,
+      "acuracia_balanceada": 0.50325,
+      "acuracia_faixa_pela_posicao": 0.804137,
+      "mae_escolha": 13.400657,
+      "spearman_escolha": 0.640579
+    },
+    {
+      "conectivo_e": "min",
+      "implicacao": "produto",
+      "agregacao": "max",
+      "adotado": false,
+      "maior_queda": 6.118433,
+      "acuracia_faixa": 0.805018,
+      "acuracia_balanceada": 0.526092,
+      "acuracia_faixa_pela_posicao": 0.80427,
+      "mae_escolha": 13.083797,
+      "spearman_escolha": 0.650763
+    },
+    {
+      "conectivo_e": "min",
+      "implicacao": "produto",
+      "agregacao": "soma",
+      "adotado": false,
+      "maior_queda": 4.101021,
+      "acuracia_faixa": 0.806056,
+      "acuracia_balanceada": 0.511868,
+      "acuracia_faixa_pela_posicao": 0.801642,
+      "mae_escolha": 13.204752,
+      "spearman_escolha": 0.653505
+    },
+    {
+      "conectivo_e": "produto",
+      "implicacao": "min",
+      "agregacao": "max",
+      "adotado": false,
+      "maior_queda": 1.495482,
+      "acuracia_faixa": 0.811063,
+      "acuracia_balanceada": 0.523348,
+      "acuracia_faixa_pela_posicao": 0.807432,
+      "mae_escolha": 13.022245,
+      "spearman_escolha": 0.636272
+    },
+    {
+      "conectivo_e": "produto",
+      "implicacao": "min",
+      "agregacao": "soma",
+      "adotado": false,
+      "maior_queda": 0.951062,
+      "acuracia_faixa": 0.811956,
+      "acuracia_balanceada": 0.527969,
+      "acuracia_faixa_pela_posicao": 0.807474,
+      "mae_escolha": 13.037538,
+      "spearman_escolha": 0.655855
+    },
+    {
+      "conectivo_e": "produto",
+      "implicacao": "produto",
+      "agregacao": "max",
+      "adotado": false,
+      "maior_queda": 0.0,
+      "acuracia_faixa": 0.808991,
+      "acuracia_balanceada": 0.532551,
+      "acuracia_faixa_pela_posicao": 0.811601,
+      "mae_escolha": 12.919869,
+      "spearman_escolha": 0.640396
+    },
+    {
+      "conectivo_e": "produto",
+      "implicacao": "produto",
+      "agregacao": "soma",
+      "adotado": true,
+      "maior_queda": 0.0,
+      "acuracia_faixa": 0.813806,
+      "acuracia_balanceada": 0.540635,
+      "acuracia_faixa_pela_posicao": 0.818155,
+      "mae_escolha": 12.751138,
+      "spearman_escolha": 0.655585
+    }
+  ],
+  "desempenho_nba": [
+    {
+      "modelo": "Ordem real do draft",
+      "spearman_vorp": 0.14038,
+      "n": 176
+    },
+    {
+      "modelo": "Mamdani (especialista)",
+      "spearman_vorp": 0.231686,
+      "n": 176
+    },
+    {
+      "modelo": "Mamdani sem idade",
+      "spearman_vorp": 0.35406,
+      "n": 176
+    },
+    {
+      "modelo": "Somente BPM",
+      "spearman_vorp": 0.395912,
+      "n": 176
+    },
+    {
+      "modelo": "Somente idade",
+      "spearman_vorp": -0.041636,
+      "n": 176
+    }
+  ],
+  "simulacao": [
+    {
+      "adequacao_ao_time": "com",
+      "ano": 2022,
+      "acuracia_faixa_modal": 0.863454,
+      "acuracia_balanceada": 0.573854,
+      "mae_escolha_esperada": 14.048682,
+      "spearman_escolha": 0.521036
+    },
+    {
+      "adequacao_ao_time": "com",
+      "ano": 2023,
+      "acuracia_faixa_modal": 0.822727,
+      "acuracia_balanceada": 0.55488,
+      "mae_escolha_esperada": 13.462246,
+      "spearman_escolha": 0.648861
+    },
+    {
+      "adequacao_ao_time": "com",
+      "ano": 2024,
+      "acuracia_faixa_modal": 0.771739,
+      "acuracia_balanceada": 0.478723,
+      "mae_escolha_esperada": 13.785349,
+      "spearman_escolha": 0.539693
+    },
+    {
+      "adequacao_ao_time": "com",
+      "ano": 2025,
+      "acuracia_faixa_modal": 0.794737,
+      "acuracia_balanceada": 0.549971,
+      "mae_escolha_esperada": 10.536739,
+      "spearman_escolha": 0.804863
+    },
+    {
+      "adequacao_ao_time": "com",
+      "ano": 2026,
+      "acuracia_faixa_modal": 0.744444,
+      "acuracia_balanceada": 0.540904,
+      "mae_escolha_esperada": 10.779815,
+      "spearman_escolha": 0.796067
+    },
+    {
+      "adequacao_ao_time": "sem (neutra)",
+      "ano": 2022,
+      "acuracia_faixa_modal": 0.863454,
+      "acuracia_balanceada": 0.586529,
+      "mae_escolha_esperada": 13.63093,
+      "spearman_escolha": 0.56914
+    },
+    {
+      "adequacao_ao_time": "sem (neutra)",
+      "ano": 2023,
+      "acuracia_faixa_modal": 0.822727,
+      "acuracia_balanceada": 0.584941,
+      "mae_escolha_esperada": 13.375362,
+      "spearman_escolha": 0.649473
+    },
+    {
+      "adequacao_ao_time": "sem (neutra)",
+      "ano": 2024,
+      "acuracia_faixa_modal": 0.782609,
+      "acuracia_balanceada": 0.508485,
+      "mae_escolha_esperada": 13.888217,
+      "spearman_escolha": 0.557655
+    },
+    {
+      "adequacao_ao_time": "sem (neutra)",
+      "ano": 2025,
+      "acuracia_faixa_modal": 0.778947,
+      "acuracia_balanceada": 0.544763,
+      "mae_escolha_esperada": 10.303986,
+      "spearman_escolha": 0.822807
+    },
+    {
+      "adequacao_ao_time": "sem (neutra)",
+      "ano": 2026,
+      "acuracia_faixa_modal": 0.738889,
+      "acuracia_balanceada": 0.530678,
+      "mae_escolha_esperada": 10.624938,
+      "spearman_escolha": 0.790292
+    }
+  ],
+  "simulacao_resumo": [
+    {
+      "adequacao_ao_time": "com",
+      "acuracia_faixa_modal": 0.79942,
+      "acuracia_balanceada": 0.539666,
+      "mae_escolha_esperada": 12.522566,
+      "spearman_escolha": 0.662104
+    },
+    {
+      "adequacao_ao_time": "sem (neutra)",
+      "acuracia_faixa_modal": 0.797325,
+      "acuracia_balanceada": 0.551079,
+      "mae_escolha_esperada": 12.364687,
+      "spearman_escolha": 0.677873
+    }
+  ],
+  "simulacao_desvio": [
+    {
+      "adequacao_ao_time": "com",
+      "acuracia_faixa_modal": 0.045973,
+      "acuracia_balanceada": 0.036132,
+      "mae_escolha_esperada": 1.716635,
+      "spearman_escolha": 0.135449
+    },
+    {
+      "adequacao_ao_time": "sem (neutra)",
+      "acuracia_faixa_modal": 0.047401,
+      "acuracia_balanceada": 0.034182,
+      "mae_escolha_esperada": 1.747798,
+      "spearman_escolha": 0.123213
+    }
+  ],
+  "variaveis_isoladas_2026": [
+    {
+      "modelo": "Somente idade",
+      "acuracia_faixa": 0.738889,
+      "acuracia_balanceada": 0.437882,
+      "acuracia_faixa_pela_posicao": 0.705556,
+      "mae_escolha": 13.777778,
+      "spearman_escolha": 0.66648
+    },
+    {
+      "modelo": "Somente impacto geral",
+      "acuracia_faixa": 0.727778,
+      "acuracia_balanceada": 0.441545,
+      "acuracia_faixa_pela_posicao": 0.694444,
+      "mae_escolha": 17.518519,
+      "spearman_escolha": 0.472004
+    },
+    {
+      "modelo": "Somente eficiência ofensiva",
+      "acuracia_faixa": 0.605556,
+      "acuracia_balanceada": 0.279762,
+      "acuracia_faixa_pela_posicao": 0.577778,
+      "mae_escolha": 21.759259,
+      "spearman_escolha": 0.443044
+    },
+    {
+      "modelo": "Somente capacidade defensiva",
+      "acuracia_faixa": 0.544444,
+      "acuracia_balanceada": 0.210317,
+      "acuracia_faixa_pela_posicao": 0.544444,
+      "mae_escolha": 28.185185,
+      "spearman_escolha": 0.112277
+    },
+    {
+      "modelo": "Somente BPM",
+      "acuracia_faixa": 0.655556,
+      "acuracia_balanceada": 0.423382,
+      "acuracia_faixa_pela_posicao": 0.638889,
+      "mae_escolha": 21.0,
+      "spearman_escolha": 0.243268
+    }
+  ],
+  "variaveis_isoladas_cv": [
+    {
+      "modelo": "Somente idade",
+      "acuracia_faixa": 0.765766,
+      "acuracia_balanceada": 0.47894,
+      "acuracia_faixa_pela_posicao": 0.758696,
+      "mae_escolha": 16.206415,
+      "spearman_escolha": 0.476409
+    },
+    {
+      "modelo": "Somente impacto geral",
+      "acuracia_faixa": 0.690579,
+      "acuracia_balanceada": 0.350706,
+      "acuracia_faixa_pela_posicao": 0.690516,
+      "mae_escolha": 23.456687,
+      "spearman_escolha": 0.228228
+    },
+    {
+      "modelo": "Somente eficiência ofensiva",
+      "acuracia_faixa": 0.63987,
+      "acuracia_balanceada": 0.271735,
+      "acuracia_faixa_pela_posicao": 0.647876,
+      "mae_escolha": 26.52263,
+      "spearman_escolha": 0.148491
+    },
+    {
+      "modelo": "Somente capacidade defensiva",
+      "acuracia_faixa": 0.620589,
+      "acuracia_balanceada": 0.260177,
+      "acuracia_faixa_pela_posicao": 0.633635,
+      "mae_escolha": 28.221769,
+      "spearman_escolha": 0.028071
+    },
+    {
+      "modelo": "Somente BPM",
+      "acuracia_faixa": 0.681081,
+      "acuracia_balanceada": 0.349515,
+      "acuracia_faixa_pela_posicao": 0.678226,
+      "mae_escolha": 24.405359,
+      "spearman_escolha": 0.120805
+    }
+  ],
+  "variaveis_isoladas_cv_desvio": [
+    {
+      "modelo": "Somente idade",
+      "acuracia_faixa": 0.032588,
+      "acuracia_balanceada": 0.039836,
+      "acuracia_faixa_pela_posicao": 0.046949,
+      "mae_escolha": 3.678656,
+      "spearman_escolha": 0.291161
+    },
+    {
+      "modelo": "Somente impacto geral",
+      "acuracia_faixa": 0.027525,
+      "acuracia_balanceada": 0.059333,
+      "acuracia_faixa_pela_posicao": 0.037158,
+      "mae_escolha": 3.441914,
+      "spearman_escolha": 0.19866
+    },
+    {
+      "modelo": "Somente eficiência ofensiva",
+      "acuracia_faixa": 0.033407,
+      "acuracia_balanceada": 0.051173,
+      "acuracia_faixa_pela_posicao": 0.043258,
+      "mae_escolha": 3.874458,
+      "spearman_escolha": 0.256319
+    },
+    {
+      "modelo": "Somente capacidade defensiva",
+      "acuracia_faixa": 0.042771,
+      "acuracia_balanceada": 0.05392,
+      "acuracia_faixa_pela_posicao": 0.05909,
+      "mae_escolha": 1.245301,
+      "spearman_escolha": 0.095172
+    },
+    {
+      "modelo": "Somente BPM",
+      "acuracia_faixa": 0.070306,
+      "acuracia_balanceada": 0.058439,
+      "acuracia_faixa_pela_posicao": 0.040688,
+      "mae_escolha": 2.154523,
+      "spearman_escolha": 0.122799
+    }
+  ],
+  "desempates": [
+    {
+      "criterio": "Qualidade estatística (adotado)",
+      "mae_cv": 12.382391,
+      "spearman_cv": 0.684886,
+      "mae_2026": 10.907407,
+      "spearman_2026": 0.802089,
+      "prospectos_empatados_2026": 4
+    },
+    {
+      "criterio": "Impacto geral",
+      "mae_cv": 12.397206,
+      "spearman_cv": 0.684762,
+      "mae_2026": 10.981481,
+      "spearman_2026": 0.801472,
+      "prospectos_empatados_2026": 4
+    },
+    {
+      "criterio": "Eficiência ofensiva",
+      "mae_cv": 12.382391,
+      "spearman_cv": 0.684886,
+      "mae_2026": 10.907407,
+      "spearman_2026": 0.802089,
+      "prospectos_empatados_2026": 4
+    },
+    {
+      "criterio": "Capacidade defensiva",
+      "mae_cv": 12.405902,
+      "spearman_cv": 0.684306,
+      "mae_2026": 10.981481,
+      "spearman_2026": 0.799314,
+      "prospectos_empatados_2026": 4
+    },
+    {
+      "criterio": "Menor idade",
+      "mae_cv": 12.397206,
+      "spearman_cv": 0.684578,
+      "mae_2026": 10.981481,
+      "spearman_2026": 0.800547,
+      "prospectos_empatados_2026": 4
+    },
+    {
+      "criterio": "Sorteio",
+      "mae_cv": 12.391934,
+      "spearman_cv": 0.684675,
+      "mae_2026": 10.935556,
+      "spearman_2026": 0.801092,
+      "prospectos_empatados_2026": 4
+    }
+  ],
+  "efeito_da_lista": [
+    {
+      "lista": "inscritos (sem vazamento)",
+      "protocolo": "teste 2026",
+      "modelo": "Classe majoritária",
+      "prospectos": 1019,
+      "acuracia_faixa": 0.7,
+      "acuracia_balanceada": 0.25,
+      "acuracia_faixa_pela_posicao": 0.7,
+      "mae_escolha": 31.888889,
+      "spearman_escolha": null
+    },
+    {
+      "lista": "inscritos (sem vazamento)",
+      "protocolo": "teste 2026",
+      "modelo": "Mamdani (especialista)",
+      "prospectos": 1019,
+      "acuracia_faixa": 0.772222,
+      "acuracia_balanceada": 0.489164,
+      "acuracia_faixa_pela_posicao": 0.733333,
+      "mae_escolha": 10.907407,
+      "spearman_escolha": 0.802089
+    },
+    {
+      "lista": "inscritos (sem vazamento)",
+      "protocolo": "teste 2026",
+      "modelo": "Regressão linear",
+      "prospectos": 1019,
+      "acuracia_faixa": 0.777778,
+      "acuracia_balanceada": 0.514652,
+      "acuracia_faixa_pela_posicao": 0.75,
+      "mae_escolha": 11.574074,
+      "spearman_escolha": 0.736587
+    },
+    {
+      "lista": "inscritos (sem vazamento)",
+      "protocolo": "teste 2026",
+      "modelo": "Random Forest",
+      "prospectos": 1019,
+      "acuracia_faixa": 0.761111,
+      "acuracia_balanceada": 0.493437,
+      "acuracia_faixa_pela_posicao": 0.7,
+      "mae_escolha": 11.425926,
+      "spearman_escolha": 0.81341
+    },
+    {
+      "lista": "inscritos (sem vazamento)",
+      "protocolo": "validação cruzada",
+      "modelo": "Classe majoritária",
+      "prospectos": 1019,
+      "acuracia_faixa": 0.768483,
+      "acuracia_balanceada": 0.25,
+      "acuracia_faixa_pela_posicao": 0.768483,
+      "mae_escolha": 31.95705,
+      "spearman_escolha": null
+    },
+    {
+      "lista": "inscritos (sem vazamento)",
+      "protocolo": "validação cruzada",
+      "modelo": "Mamdani (especialista)",
+      "prospectos": 1019,
+      "acuracia_faixa": 0.794952,
+      "acuracia_balanceada": 0.532087,
+      "acuracia_faixa_pela_posicao": 0.801191,
+      "mae_escolha": 12.382391,
+      "spearman_escolha": 0.684886
+    },
+    {
+      "lista": "inscritos (sem vazamento)",
+      "protocolo": "validação cruzada",
+      "modelo": "Regressão linear",
+      "prospectos": 1019,
+      "acuracia_faixa": 0.781308,
+      "acuracia_balanceada": 0.510154,
+      "acuracia_faixa_pela_posicao": 0.794257,
+      "mae_escolha": 13.405917,
+      "spearman_escolha": 0.63156
+    },
+    {
+      "lista": "inscritos (sem vazamento)",
+      "protocolo": "validação cruzada",
+      "modelo": "Random Forest",
+      "prospectos": 1019,
+      "acuracia_faixa": 0.79208,
+      "acuracia_balanceada": 0.536962,
+      "acuracia_faixa_pela_posicao": 0.78791,
+      "mae_escolha": 13.661727,
+      "spearman_escolha": 0.609544
+    },
+    {
+      "lista": "antiga (com vazamento)",
+      "protocolo": "teste 2026",
+      "modelo": "Classe majoritária",
+      "prospectos": 732,
+      "acuracia_faixa": 0.649351,
+      "acuracia_balanceada": 0.25,
+      "acuracia_faixa_pela_posicao": 0.649351,
+      "mae_escolha": 31.888889,
+      "spearman_escolha": null
+    },
+    {
+      "lista": "antiga (com vazamento)",
+      "protocolo": "teste 2026",
+      "modelo": "Mamdani (especialista)",
+      "prospectos": 732,
+      "acuracia_faixa": 0.558442,
+      "acuracia_balanceada": 0.375687,
+      "acuracia_faixa_pela_posicao": 0.551948,
+      "mae_escolha": 14.703704,
+      "spearman_escolha": 0.793483
+    },
+    {
+      "lista": "antiga (com vazamento)",
+      "protocolo": "teste 2026",
+      "modelo": "Regressão linear",
+      "prospectos": 732,
+      "acuracia_faixa": 0.603896,
+      "acuracia_balanceada": 0.431016,
+      "acuracia_faixa_pela_posicao": 0.584416,
+      "mae_escolha": 15.833333,
+      "spearman_escolha": 0.727639
+    },
+    {
+      "lista": "antiga (com vazamento)",
+      "protocolo": "teste 2026",
+      "modelo": "Random Forest",
+      "prospectos": 732,
+      "acuracia_faixa": 0.649351,
+      "acuracia_balanceada": 0.455632,
+      "acuracia_faixa_pela_posicao": 0.623377,
+      "mae_escolha": 15.240741,
+      "spearman_escolha": 0.685522
+    },
+    {
+      "lista": "antiga (com vazamento)",
+      "protocolo": "validação cruzada",
+      "modelo": "Classe majoritária",
+      "prospectos": 732,
+      "acuracia_faixa": 0.683563,
+      "acuracia_balanceada": 0.25,
+      "acuracia_faixa_pela_posicao": 0.683563,
+      "mae_escolha": 31.95705,
+      "spearman_escolha": null
+    },
+    {
+      "lista": "antiga (com vazamento)",
+      "protocolo": "validação cruzada",
+      "modelo": "Mamdani (especialista)",
+      "prospectos": 732,
+      "acuracia_faixa": 0.632102,
+      "acuracia_balanceada": 0.423572,
+      "acuracia_faixa_pela_posicao": 0.629405,
+      "mae_escolha": 16.011216,
+      "spearman_escolha": 0.691824
+    },
+    {
+      "lista": "antiga (com vazamento)",
+      "protocolo": "validação cruzada",
+      "modelo": "Regressão linear",
+      "prospectos": 732,
+      "acuracia_faixa": 0.657775,
+      "acuracia_balanceada": 0.473221,
+      "acuracia_faixa_pela_posicao": 0.65545,
+      "mae_escolha": 15.934614,
+      "spearman_escolha": 0.586068
+    },
+    {
+      "lista": "antiga (com vazamento)",
+      "protocolo": "validação cruzada",
+      "modelo": "Random Forest",
+      "prospectos": 732,
+      "acuracia_faixa": 0.650054,
+      "acuracia_balanceada": 0.413512,
+      "acuracia_faixa_pela_posicao": 0.664555,
+      "mae_escolha": 16.773932,
+      "spearman_escolha": 0.49717
+    }
+  ],
+  "regras_takagi_sugeno": [
+    "SE ofensiva é baixo E defensiva é baixo E impacto é baixo E idade é médio ENTÃO valor = 27.3 + 4.7·ofensiva + 1.7·defensiva + 8.7·impacto + -52.4·idade",
+    "SE ofensiva é baixo E defensiva é alto E impacto é médio E idade é médio ENTÃO valor = 27.9 + 3.4·ofensiva + 0.2·defensiva + 9.4·impacto + -52.0·idade",
+    "SE ofensiva é alto E defensiva é médio E impacto é médio E idade é médio ENTÃO valor = 30.5 + 2.8·ofensiva + 1.5·defensiva + 11.0·impacto + -60.0·idade",
+    "SE ofensiva é alto E defensiva é alto E impacto é alto E idade é médio ENTÃO valor = 32.3 + 4.2·ofensiva + -1.0·defensiva + 13.3·impacto + -65.8·idade"
+  ],
+  "n_prospectos": 1019,
+  "n_escolhidos_universitarios": 232,
+  "n_escolhidos_fora_da_lista": 4
+}

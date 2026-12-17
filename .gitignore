@@ -1,0 +1,25 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Dados baixados das fontes (recriados por `python -m draftfuzzy coletar`)
+# backend/data/raw/
+
+# Frontend
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+npm-debug.log*
+
+# Editores e sistema operacional
+.vscode/
+.idea/
+.env
+Thumbs.db
+desktop.ini
+.DS_Store
